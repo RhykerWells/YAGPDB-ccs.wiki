@@ -45,3 +45,10 @@ More
     • [[deposit|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/depostit]]<br>
     • [[withdraw|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/withdraw]]<br>
 </details>
+<details>
+    <summary>MoneyManagement</summary>
+    • [[join-message|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/join-message]]<br>
+    • [[leave-message|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/leave-message]]<br>
+    • [[set|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set]]<br>
+    • [[view-settings|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/viewsettings]]<br>
+</details>
