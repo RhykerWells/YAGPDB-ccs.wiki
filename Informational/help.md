@@ -1,13 +1,13 @@
 <u>**Informational/Help**</u>
 
-**Description**
+**Description**<br>
 Help allows you to view a shortened in-server variation of this wiki
 
-**Use**
+**Use**<br>
 `ecohelp [Command`]
 
-**Aliases**
+**Aliases**<br>
 None
 
-**Required**
+**Required**<br>
 `YES`
