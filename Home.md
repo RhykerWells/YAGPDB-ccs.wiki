@@ -18,3 +18,7 @@ The aims for this project is to have a fully fledged economy inside CC via YAGPD
 - More
 
 <u>**Modules**</u>
+<details>
+<summary>Informational</summary>
+	[balance](Informational/balance.md)
+</details>
