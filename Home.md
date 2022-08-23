@@ -52,3 +52,12 @@ More
     • [[set|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set]]<br>
     • [[view-settings|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/viewsettings]]<br>
 </details>
+<details>
+    <summary>Shop</summary>
+    • [[buy-item|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/buy-item]]<br>
+    • [[create-item|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/create-item]]<br>
+    • [[use-item|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/use-item]]<br>
+    • [[item-info|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/item-info]]<br>
+    • [[inventory|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/inventory]]<br>
+    • [[shop|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/shop]]<br>
+</details>
