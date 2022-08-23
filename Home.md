@@ -46,7 +46,7 @@ More
     • [[withdraw|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/withdraw]]<br>
 </details>
 <details>
-    <summary>MoneyManagement</summary>
+    <summary>Settings</summary>
     • [[join-message|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/join-message]]<br>
     • [[leave-message|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/leave-message]]<br>
     • [[set|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set]]<br>
