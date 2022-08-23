@@ -19,6 +19,6 @@ The aims for this project is to have a fully fledged economy inside CC via YAGPD
 
 <u>**Modules**</u>
 <details>
-<summary>Informational</summary>
-	- [<a href="https://github.com/Ranger-4297/YAGPDB-ccs/wiki/balance">Balance</a>]
+    <summary>Informational</summary>
+    - [balance](balance.md)
 </details>
