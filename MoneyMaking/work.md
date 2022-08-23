@@ -1,7 +1,7 @@
 <u>**MoneyMaking/Work**</u>
 
 **Description**<br>
-Works for a value in between `min` and `max` multiplied by a random integer up to 3
+Works for a value in between `min` and `max` multiplied up to 2
 
 **Use**<br>
 `work`
