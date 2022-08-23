@@ -37,3 +37,11 @@ More
     • [[crime|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/crime]]<br>
     • [[rob|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/crime]]
 </details>
+<details>
+    <summary>MoneyMaking</summary>
+    • [[add-money|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/add-money]]<br>
+    • [[remove-money|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/remove-money]]<br>
+    • [[give-money|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/give-money]]<br>
+    • [[deposit|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/depostit]]<br>
+    • [[withdraw|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/withdraw]]<br>
+</details>
