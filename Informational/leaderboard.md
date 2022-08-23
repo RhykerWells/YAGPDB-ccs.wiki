@@ -1,4 +1,4 @@
-<u>**Informational/Help**</u>
+<u>**Informational/Leaderboard**</u>
 
 **Description**<br>
 Views the servers <u>cash</u> leaderboard.
