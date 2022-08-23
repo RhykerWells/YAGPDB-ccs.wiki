@@ -27,7 +27,7 @@ The aims for this project is to have a fully fledged economy inside CC via YAGPD
 
 <h2><u>Setup</u></h2>
 
-If you're setting up for the first time, add the [set](https://github.com/ranger-4297/yagpdb-ccs/blob/main/Economy/V4/Settings/Set.cc.go) command, and run `set default`.
+If you're setting up for the first time, add the [set](https://github.com/ranger-4297/yagpdb-ccs/blob/main/Economy/V5/Settings/Set.cc.go) command, and run `set default`.
 
 <h><u>Modules</u></h2>
 <details>

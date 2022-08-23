@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/V4/Informational">Informational</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/V4/Informational/help.cc.go">Help</a></h1>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/V5/Informational">Informational</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/V5/Informational/help.cc.go">Help</a></h1>
 
 <h3>Description</h3>
 
