@@ -1,27 +1,35 @@
-Welcome to my YAGPDB-ccs wiki!
+<h1>YAGPDB Economy CC documentation</h1>
 
 This wiki will be used to document the `Economy` section of commands.
 Which is now my main focus.
 
+<h2>Information on the system</h2>
 
 The economy system is my biggest YAGPDB project yet.
 I have no end goals for this project, and no active plans for ending it.
 
 The aims for this project is to have a fully fledged economy inside CC via YAGPDB.
 
-<u>**Features**</u><br>
-Customizable server shop<br>
-Configurable settings<br>
-Extensive and well-tested commands<br>
-Documentation on each command<br>
-Easy-to-read embeds<br>
-More
+<h2><u>Features</u></h2>
+<ul>
+    <li>Customizable server shop<br></li>
+    <li>Configurable settings<br></li>
+    <li>Extensive and well-tested commands<br></li>
+    <li>Documentation on each command<br></li>
+    <li>Easy-to-read embeds<br></li>
+    <li>More</li>
+</ul>
 
-<u>**Arguments**</u><br>
+<h2><u>Arguments</u></h2>
+
 ` [ ` & ` ] ` Are to signify **Optional** arguments<br>
 ` < ` & ` > ` Are to signify **Required** arguments
 
-<u>**Modules**</u>
+<h2><u>Setup</u></h2>
+
+If you're setting up for the first time, add the [set](https://github.com/ranger-4297/yagpdb-ccs/blob/main/Economy/V4/Settings/Set.cc.go) command, and run `set default`.
+
+<h><u>Modules</u></h2>
 <details>
     <summary>Informational</summary>
     • [[balance|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/balance]]<br>
