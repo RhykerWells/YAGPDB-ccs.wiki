@@ -1,4 +1,4 @@
-<u>**Informational/Rollnumber**</u>
+<u>**MoneyMaking/Rollnumber**</u>
 
 **Description**<br>
 Rolls a number, 1-100 with a max chance of 5*<bet>
