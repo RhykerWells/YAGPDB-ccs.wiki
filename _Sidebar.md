@@ -1,1 +1,1 @@
-[Home](Home.md)
+[Home](https://github.com/Ranger-4297/YAGPDB-ccs/wiki/home)
