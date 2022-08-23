@@ -22,10 +22,8 @@ The aims for this project is to have a fully fledged economy inside CC via YAGPD
 
 <h2><u>Arguments</u></h2>
 
-` [ ` & ` ] ` Are to signify <h3>Optional</h3>
- arguments
-` < ` & ` > ` Are to signify <h3>Required</h3>
- arguments
+` [ ` & ` ] ` Are to signify **Optional** arguments
+` < ` & ` > ` Are to signify **Required** arguments
 
 <h2><u>Setup</u></h2>
 
