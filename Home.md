@@ -9,12 +9,12 @@ I have no end goals for this project, and no active plans for ending it.
 
 The aims for this project is to have a fully fledged economy inside CC via YAGPDB.
 
-<u>**Features**</u>
-Customizable server shop
-Configurable settings
-Extensive and well-tested commands
-Documentation on each command
-Easy-to-read embeds
+<u>**Features**</u><br>
+Customizable server shop<br>
+Configurable settings<br>
+Extensive and well-tested commands<br>
+Documentation on each command<br>
+Easy-to-read embeds<br>
 More
 
 <u>**Arguments**</u>
