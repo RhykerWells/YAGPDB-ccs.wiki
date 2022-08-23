@@ -17,8 +17,8 @@ Documentation on each command<br>
 Easy-to-read embeds<br>
 More
 
-<u>**Arguments**</u>
-` [ ` & ` ] ` Are to signify **Optional** arguments
+<u>**Arguments**</u><br>
+` [ ` & ` ] ` Are to signify **Optional** arguments<br>
 ` < ` & ` > ` Are to signify **Required** arguments
 
 <u>**Modules**</u>
