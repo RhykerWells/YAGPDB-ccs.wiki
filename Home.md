@@ -10,17 +10,17 @@ I have no end goals for this project, and no active plans for ending it.
 The aims for this project is to have a fully fledged economy inside CC via YAGPDB. These commands are largely inspired off of Unbelievaboat, my very first 
 
 <u>**Features**</u>
-- Customizable server shop
-- Configurable settings
-- Extensive and well-tested commands
-- Documentation on each command
-- Easy-to-read embeds
-- More
+Customizable server shop
+Configurable settings
+Extensive and well-tested commands
+Documentation on each command
+Easy-to-read embeds
+More
 
 <u>**Modules**</u>
 <details>
     <summary>Informational</summary>
-    • - [[balance|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/balance]]<br>
-    • - [[help|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/help]]<br>
-    • - [[leaderboard|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/leaderboard]]
+    • [[balance|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/balance]]<br>
+    • [[help|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/help]]<br>
+    • [[leaderboard|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/leaderboard]]
 </details>
