@@ -1,19 +1,24 @@
 <u>**MoneyMaking/Rollnumber**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Rolls a number, 1-100 with a max chance of 5*<bet>
 
-**Use**<br>
+<h3>Use</h3>
+
 `rollnumber <Bet:Amount>`
 
-**Payouts**<br>
+<h3>Payouts</h3>
+
 64 and below - lose
 65 to 89 - <Bet>
 90 - 99 - <Bet>*3
 100 - <Bet>*5
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `rollnum`, `rn`
 
-**Required**<br>
+<h3>Required</h3>
+
 `NO`

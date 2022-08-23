@@ -1,13 +1,17 @@
 <u>**MoneyMaking/Work**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Works for a value in between `min` and `max` multiplied up to 2
 
-**Use**<br>
+<h3>Use</h3>
+
 `work`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `job`, `getpaid`, `get-paid`, `labour`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

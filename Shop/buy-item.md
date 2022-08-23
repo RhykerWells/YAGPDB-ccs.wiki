@@ -1,13 +1,17 @@
 <u>**Shop/Buyitem**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Purchases an item from the shop and stores it in your inventory
 
-**Use**<br>
+<h3>Use</h3>
+
 `buyitem <Item> [Quantity]`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `buy-item`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

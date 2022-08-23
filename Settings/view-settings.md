@@ -1,13 +1,17 @@
 <u>**Settings/Viewsetting**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Views the current servers economy settings.
 
-**Use**<br>
+<h3>Use</h3>
+
 `viewsettings`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `view-settings`, `viewsetting`, `view-setting`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

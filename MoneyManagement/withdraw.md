@@ -1,13 +1,17 @@
 <u>**MoneyManagement/Withdraw**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
  Withdraws moneu from your bank to your cash.
 
-**Use**<br>
+<h3>Use</h3>
+
 `Withdraw <Amount>`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `with`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

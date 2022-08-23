@@ -1,13 +1,17 @@
 <u>**MoneyMaking/Rob**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Attempts to rob a specified user for some of their cash balance.
 
-**Use**<br>
+<h3>Use</h3>
+
 `rov <User:Mention/ID>`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `rob`, `steal`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

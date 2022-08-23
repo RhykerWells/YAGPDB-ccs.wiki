@@ -1,7 +1,9 @@
 <u>**Settings/joinMessage**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Sets a users start balance upon (re)joining server.
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

@@ -1,13 +1,17 @@
-<u>**Informational/Help**</u>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/V4/Informational">Informational</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/V4/Informational/help.cc.go">Help</a></h1>
 
-**Description**<br>
+<h3>Description</h3>
+
 Help allows you to view a shortened in-server variation of this wiki.
 
-**Use**<br>
+<h3>Use</h3>
+
 `ecohelp [Command]`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 None
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

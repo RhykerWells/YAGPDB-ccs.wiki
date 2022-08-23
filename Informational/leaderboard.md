@@ -1,13 +1,17 @@
 <u>**Informational/Leaderboard**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Views the servers <u>cash</u> leaderboard.
 
-**Use**<br>
+<h3>Use</h3>
+
 `leaderboard`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `lb`, `top`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

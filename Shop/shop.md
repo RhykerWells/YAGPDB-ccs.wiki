@@ -1,13 +1,17 @@
 <u>**Shop/Shop**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Lists all items in the servers shop to be purchased via `buy-item`
 
-**Use**<br>
+<h3>Use</h3>
+
 `shop [Page:Int]`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `store`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

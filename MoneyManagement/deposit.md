@@ -1,13 +1,17 @@
 <u>**MoneyManagement/Deposit**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Deposits money to your bank from your cash.
 
-**Use**<br>
+<h3>Use</h3>
+
 `deposit <Amount>`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `dep`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

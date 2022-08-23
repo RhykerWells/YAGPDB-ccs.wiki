@@ -1,13 +1,17 @@
 <u>**MoneyManking/Coinflip**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Flips a coin, bet on heads or tails for a 50% chance of a payout
 
-**Use**<br>
+<h3>Use</h3>
+
 `coinflip <Side:Heads/Tails> <Bet:Amount>`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `cf`, `flipcoin`, `fc`
 
-**Required**<br>
+<h3>Required</h3>
+
 `NO`

@@ -1,13 +1,17 @@
-<u>**Informational/Balance**</u>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/V4/Informational">Informational</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/V4/Informational/balance.cc.go">Balance</a></h1>
 
-**Description**<br>
+<h3>Description</h3>
+
 Balance allows you to view your cash, bank and network (cash+bank) balances. With optional user parameter.
 
-**Use**<br>
+<h3>Use</h3>
+
 `balance <User:Mention/ID>`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `bal`, `wallet`, `money`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

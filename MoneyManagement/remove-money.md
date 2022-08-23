@@ -1,16 +1,20 @@
 <u>**MoneyManagement/Removemoney**</u>
 
-|:warning: This command requires `ManageServer` or `Administrator`|
-| --- |
+| :warning: This command requires `ManageServer` or `Administrator` |
+| ----------------------------------------------------------------- |
 
-**Description**<br>
+<h3>Description</h3>
+
 Removes money from a specified users cash/bank balance.
 
-**Use**<br>
+<h3>Use</h3>
+
 `removemoney <User:Mention/ID> <Destination:Cash/Bank> <Amount>`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `remove-money`, `decmoney`, `dec-money`, `decreasemoney`, `decrease-money`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

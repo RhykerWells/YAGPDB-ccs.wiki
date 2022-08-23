@@ -1,16 +1,21 @@
 <u>**Settings/Set**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Allows you to configure the economy settings in the current server.
 
-**Use**<br>
+<h3>Use</h3>
+
 `Set <Setting> <Value>`
 
-**Settings**<br>
+<h3>Settings</h3>
+
 `max`, `min`, `symbol` , `startBalance`, `workCD`, `incomeCD`, `crimeCD`, `robCD`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `config`, `configure`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

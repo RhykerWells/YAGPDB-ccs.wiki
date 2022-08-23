@@ -1,13 +1,17 @@
 <u>**Shop/Inventory**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Lists your current inventory of items, to be used with `use-item`
 
-**Use**<br>
+<h3>Use</h3>
+
 `inventory`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `inv`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`

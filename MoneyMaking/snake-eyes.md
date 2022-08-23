@@ -1,14 +1,18 @@
 <u>**MoneyMaking/Leaderboard**</u>
 
-**Description**<br>
-Rolls 2 dice. If both land on 1 then you win 36*<Bet>.<br>
+<h3>Description</h3>
+
+Rolls 2 dice. If both land on 1 then you win 36*<Bet>.
 Chance of landing snake-eyes is 1:36
 
-**Use**<br>
+<h3>Use</h3>
+
 `snake`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `snake-eyes`, `snakeyes`, `snak-eyes`
 
-**Required**<br>
+<h3>Required</h3>
+
 `NO`

@@ -1,13 +1,17 @@
 <u>**Shop/Createitem**</u>
 
-**Description**<br>
+<h3>Description</h3>
+
 Creates an item for the shop to be purchased with the `buy-item` command
 
-**Use**<br>
+<h3>Use</h3>
+
 `createitem <Name> <Price:Int> <Quantity> <Description>`
 
-**Aliases**<br>
+<h3>Aliases</h3>
+
 `create-item`, `newitem`, `new-item`
 
-**Required**<br>
+<h3>Required</h3>
+
 `YES`
