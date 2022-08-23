@@ -12,8 +12,8 @@
 <details>
     <summary>MoneyMaking</summary>
     • [[coin-flip|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/coin-flip]]<br>
-    • [[roll-number|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/roll-numb<br>er]]<br>
-    • [[snake-eyes|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/snake-eyes<br>]]<br>
+    • [[roll-number|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/roll-number]]<br>
+    • [[snake-eyes|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/snake-eyes]]<br>
     • [[work|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/work]]<br>
     • [[crime|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/crime]]<br>
     • [[rob|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/crime]]
