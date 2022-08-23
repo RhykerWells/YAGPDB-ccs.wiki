@@ -7,7 +7,7 @@ Which is now my main focus.
 The economy system is my biggest YAGPDB project yet.
 I have no end goals for this project, and no active plans for ending it.
 
-The aims for this project is to have a fully fledged economy inside CC via YAGPDB. These commands are largely inspired off of Unbelievaboat, my very first 
+The aims for this project is to have a fully fledged economy inside CC via YAGPDB.
 
 <u>**Features**</u>
 Customizable server shop
@@ -16,6 +16,10 @@ Extensive and well-tested commands
 Documentation on each command
 Easy-to-read embeds
 More
+
+<u>**Arguments**</u>
+` [ ` & ` ] ` Are to signify **Optional** arguments
+` < ` & ` > ` Are to signify **Required** arguments
 
 <u>**Modules**</u>
 <details>
