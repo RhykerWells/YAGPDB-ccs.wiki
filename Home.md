@@ -34,7 +34,6 @@ If you're setting up for the first time, add the [set](https://github.com/ranger
     <summary>Informational</summary>
     • [[balance|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/balance]]
     • [[help|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/help]]
-    • [[leaderboard|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/leaderboard]]
 </details>
 <details>
     <summary>MoneyMaking</summary>
