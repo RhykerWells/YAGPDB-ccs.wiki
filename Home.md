@@ -69,3 +69,8 @@ If you're setting up for the first time, add the [set](https://github.com/ranger
     • [[inventory|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/inventory]]
     • [[shop|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/shop]]
 </details>
+<details>
+    <summary>Plugins</summary>
+    • [[Accounts|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/accounts]]<br>
+    • [[Timely|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/timely]]<br>
+</details>
