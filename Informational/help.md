@@ -2,7 +2,7 @@
 
 <h3>Description</h3>
 
-Help allows you to view a shortened in-server variation of this wiki.
+Help allows you to view an in-server help page of all base economy commands.
 
 <h3>Use</h3>
 
