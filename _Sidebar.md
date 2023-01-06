@@ -42,3 +42,8 @@
     • [[inventory|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/inventory]]<br>
     • [[shop|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/shop]]
 </details>
+<details>
+    <summary>Plugins</summary>
+    • [[Accounts|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/accounts]]<br>
+    • [[Timely|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/timely]]<br>
+</details>
