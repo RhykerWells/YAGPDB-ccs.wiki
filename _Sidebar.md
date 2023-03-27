@@ -15,7 +15,7 @@
     • [[snake-eyes|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/snake-eyes]]<br>
     • [[work|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/work]]<br>
     • [[crime|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/crime]]<br>
-    • [[rob|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/crime]]
+    • [[rob|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/rob]]
 </details>
 <details>
     <summary>MoneyManagement</summary>
