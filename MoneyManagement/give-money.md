@@ -10,7 +10,7 @@ Gives money to a specified user from your cash balance.
 
 <h3>Aliases</h3>
 
-`give-money`, `laonmoney`, `loan-money`
+`give-money`, `loanmoney`, `loan-money`, `pay`
 
 <h3>Required</h3>
 
