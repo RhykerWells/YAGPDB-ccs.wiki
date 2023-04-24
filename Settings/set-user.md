@@ -18,4 +18,4 @@ Allows you to configure the public status of your balance, trades, inventory and
 
 <h3>Required</h3>
 
-`YES`
+`NO`

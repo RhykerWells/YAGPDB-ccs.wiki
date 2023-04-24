@@ -17,4 +17,4 @@ Allows you to reset a users cash, bank, and data settings within the economy.
 
 <h3>Required</h3>
 
-`YES`
+`NO`
