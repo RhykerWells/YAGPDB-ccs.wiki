@@ -4,8 +4,8 @@
 
 Leaderboard allows you to view who has the most `cash` balance within the server.
 
-> **Note**
-> If a user has set their leaderboard status to private with `-userset leaderboard no`, then you will not be able to see their progress or status
+> **Note**  
+> If a user has set their leaderboard status to private with `-userset leaderboard no`, then you will not be able to see them within the leaderboard
 
 <h3>Use</h3>
 
