@@ -1,8 +1,8 @@
-<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/V6/MoneyManagement">MoneyManagement</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/V6/MoneyManagement/giveMoney.cc.go">Givemoney</a></h1>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/MoneyManagement">MoneyManagement</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/MoneyManagement/giveMoney.cc.go">Givemoney</a></h1>
 
 <h3>Description</h3>
 
-Gives money to a specified user from your cash.
+Gives money to a specified user from your cash balance.
 
 <h3>Use</h3>
 

@@ -13,7 +13,7 @@ The aims for this project is to have a fully fledged economy inside CC via YAGPD
 <h2><u>Features</u></h2>
 <ul>
     <li>Customizable server shop</li>
-    <li>Configurable settings</li>
+    <li>Highly customizable settings</li>
     <li>Extensive and well-tested commands</li>
     <li>Documentation on each command</li>
     <li>Easy-to-read embeds</li>
@@ -27,13 +27,13 @@ The aims for this project is to have a fully fledged economy inside CC via YAGPD
 
 <h2><u>Setup</u></h2>
 
-If you're setting up for the first time, add the [set](https://github.com/ranger-4297/yagpdb-ccs/blob/main/Economy/V6/Settings/Set.cc.go) command, and run `set default`.
+If you're setting up for the first time, add the [set](https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/Settings-administrative/server-set.cc.go) command, and run `set default`.
 
 <h><u>Modules</u></h2>
 <details>
     <summary>Informational</summary>
     • [[balance|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/balance]]
-    • [[help|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/help]]
+    • [[leaderboard|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/leaderboard]]
 </details>
 <details>
     <summary>MoneyMaking</summary>
@@ -42,10 +42,12 @@ If you're setting up for the first time, add the [set](https://github.com/ranger
     • [[snake-eyes|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/snake-eyes]]
     • [[work|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/work]]
     • [[crime|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/crime]]
-    • [[rob|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/crime]]
+    • [[rob|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/rob]]
+    • [[russian-roulette|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/russian-roulettte]]
 </details>
 <details>
     <summary>MoneyManagement</summary>
+    • [[set-balance|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set-balance]]
     • [[add-money|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/add-money]]
     • [[remove-money|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/remove-money]]
     • [[give-money|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/give-money]]
@@ -56,13 +58,17 @@ If you're setting up for the first time, add the [set](https://github.com/ranger
     <summary>Settings</summary>
     • [[join-message|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/join-message]]
     • [[leave-message|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/leave-message]]
-    • [[set|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set]]
+    • [[set-server|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set-server]]
+    • [[set-user|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set-user]]
+    • [[reset-user|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/reset-user]]
     • [[view-settings|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/viewsettings]]
 </details>
 <details>
     <summary>Shop</summary>
     • [[buy-item|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/buy-item]]
     • [[create-item|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/create-item]]
+    • [[remove-item|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/remove-item]]
+    • [[edit-item|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/edit-item]]
     • [[use-item|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/use-item]]
     • [[item-info|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/item-info]]
     • [[inventory|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/inventory]]

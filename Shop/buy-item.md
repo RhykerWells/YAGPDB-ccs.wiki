@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/V6/Shop">Shop</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/V6/Shop/buy-item.cc.go">Buyitem</a></h1>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/Shop">Shop</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/Shop/buy-item.cc.go">Buyitem</a></h1>
 
 <h3>Description</h3>
 
