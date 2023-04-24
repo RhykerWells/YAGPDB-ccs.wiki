@@ -18,7 +18,7 @@ The loses bet is then divided up and split between the winners.
 
 <h3>Payouts</h3>
 
-<Bet>/<Num of players> per player
+`<Bet>`/`<Num of players>` per player
 
 <h3>Aliases</h3>
 
