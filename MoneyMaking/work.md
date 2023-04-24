@@ -4,7 +4,7 @@
 
 Works for a value in between `min` and `max` multiplied up to 2
 
-> **Note**
+> **Note:**  
 > If custom responses are enabled (`-set responses enabled`), and you have added custom responses (`-addresponse work <RESPONSE HERE>`) work will choose a random response.
 
 <h3>Use</h3>
