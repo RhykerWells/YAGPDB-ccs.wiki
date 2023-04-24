@@ -11,9 +11,9 @@ Rolls a number, 1-100 with a max chance of 5*\<bet>
 <h3>Payouts</h3>
 
 64 and below - lose  
-65 to 89 - \<Bet>  
-90 - 99 - \<Bet>*3  
-100 - \<Bet>*5
+65 to 89 - `<Bet>`  
+90 - 99 - `<Bet>*3`  
+100 - `<Bet>*5`
 
 <h3>Aliases</h3>
 
