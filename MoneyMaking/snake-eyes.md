@@ -7,7 +7,7 @@ Chance of landing snake-eyes is 1:36
 
 <h3>Use</h3>
 
-`snake`
+`snake-eyes <Bet:Amount>`
 
 <h3>Aliases</h3>
 
