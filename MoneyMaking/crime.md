@@ -5,7 +5,7 @@
 Commits a crime for a higher payout chance.
 Value in between `min` and `max` multiplied up to 4
 
-> **Note**
+> **Note:**  
 > If custom responses are enabled (`-set responses enabled`), and you have added custom responses (`-addresponse crime <RESPONSE HERE>`) any successful crimes will chose a random custom response.
 
 <h3>Use</h3>
