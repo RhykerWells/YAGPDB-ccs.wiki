@@ -43,7 +43,7 @@ If you're setting up for the first time, add the [set](https://github.com/Ranger
     • [[work|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/work]]
     • [[crime|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/crime]]
     • [[rob|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/rob]]
-    • [[russian-roulette|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/russian-roulettte]]
+    • [[russian-roulette|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/russian-roulette]]
 </details>
 <details>
     <summary>MoneyManagement</summary>
