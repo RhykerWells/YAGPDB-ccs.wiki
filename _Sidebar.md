@@ -23,7 +23,7 @@
     • [[add-money|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/add-money]]
     • [[remove-money|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/remove-money]]
     • [[give-money|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/give-money]]
-    • [[deposit|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/depostit]]
+    • [[deposit|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/deposit]]
     • [[withdraw|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/withdraw]]
 </details>
 <details>
