@@ -9,7 +9,7 @@ Allows you to configure the economy settings in the current server.
 
 <h3>Use</h3>
 
-`Set <Setting> <Value>`
+`server-set <Setting> <Value>`
 
 <h3>Settings</h3>
 
