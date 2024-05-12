@@ -1,14 +1,11 @@
 <h1>YAGPDB Economy CC documentation</h1>
 
-This wiki will be used to document the `Economy` section of commands.
-Which is now my main focus.
-
 <h2>Information on the system</h2>
 
 The economy system is my biggest YAGPDB project yet.
 I have no end goals for this project, and no active plans for ending it.
 
-The aims for this project is to have a fully fledged economy inside CC via YAGPDB.
+The aims for this project is to have a fully fledged and customizable economy inside YAGPDB via CCs.
 
 <h2><u>Features</u></h2>
 <ul>
@@ -17,7 +14,7 @@ The aims for this project is to have a fully fledged economy inside CC via YAGPD
     <li>Extensive and well-tested commands</li>
     <li>Documentation on each command</li>
     <li>Easy-to-read embeds</li>
-    <li>More</li>
+    <li>More!</li>
 </ul>
 
 <h2><u>Arguments</u></h2>
@@ -37,6 +34,7 @@ If you're setting up for the first time, add the [set](https://github.com/Ranger
 </details>
 <details>
     <summary>MoneyMaking</summary>
+    • [[cock-fight|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/cock-fight]]
     • [[coin-flip|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/coin-flip]]
     • [[roll-number|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/roll-number]]
     • [[snake-eyes|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/snake-eyes]]
@@ -62,6 +60,7 @@ If you're setting up for the first time, add the [set](https://github.com/Ranger
     • [[set-user|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set-user]]
     • [[reset-user|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/reset-user]]
     • [[view-settings|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/viewsettings]]
+    • [[add-response|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/add-response]]
 </details>
 <details>
     <summary>Shop</summary>
@@ -78,4 +77,6 @@ If you're setting up for the first time, add the [set](https://github.com/Ranger
     <summary>Plugins</summary>
     • [[Accounts|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/accounts]]
     • [[Timely|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/timely]]
+    • [[sell|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/sell]]
+    • [[roulette|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/roulette]]
 </details>
