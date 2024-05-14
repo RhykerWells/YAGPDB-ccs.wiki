@@ -9,6 +9,7 @@
 </details>
 <details>
     <summary>MoneyMaking</summary>
+    • [[cock-fight|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/cock-fight]]
     • [[coin-flip|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/coin-flip]]
     • [[roll-number|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/roll-number]]
     • [[snake-eyes|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/snake-eyes]]
@@ -48,6 +49,8 @@
 </details>
 <details>
     <summary>Plugins</summary>
-    • [[Accounts|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/accounts]]<br>
-    • [[Timely|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/timely]]<br>
+    • [[Accounts|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/accounts]]
+    • [[Timely|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/timely]]
+    • [[Sell|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/sell]]
+    • [[Roulette|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/roulette]]
 </details>
