@@ -46,6 +46,7 @@
     • [[item-info|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/item-info]]
     • [[inventory|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/inventory]]
     • [[shop|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/shop]]
+    • [[add-response|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/add-response]]
 </details>
 <details>
     <summary>Plugins</summary>
