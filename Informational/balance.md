@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/Informational">Informational</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/Informational/balance.cc.go">Balance</a></h1>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/Informational">Informational</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/Informational/balance.yag">Balance</a></h1>
 
 <h3>Description</h3>
 
@@ -10,7 +10,7 @@ Balance allows you to view your cash, bank and network (cash+bank) balances. Wit
 
 <h3>Aliases</h3>
 
-`bal`, `wallet`, `money`
+`bal`, `wallet`
 
 <h3>Required</h3>
 
