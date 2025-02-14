@@ -24,7 +24,7 @@ The aims for this project is to have a fully fledged and customizable economy in
 
 <h2><u>Setup</u></h2>
 
-If you're setting up for the first time, add the [set](https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/Settings-administrative/server-set.cc.go) command, and run `server-set default`.
+If you're setting up for the first time, add the [set](https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/Settings/setServer.yag) command, and run `set-server default`.
 
 <h><u>Modules</u></h2>
 <details>
@@ -79,4 +79,5 @@ If you're setting up for the first time, add the [set](https://github.com/Ranger
     • [[Timely|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/timely]]
     • [[sell|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/sell]]
     • [[roulette|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/roulette]]
+    • [[blackjack|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/blackjack]]
 </details>
