@@ -6,7 +6,7 @@ Rolls a number, 1-100 with a max chance of 5*\<bet>
 
 <h3>Use</h3>
 
-`rollnumber <Bet:Amount>`
+`roll-number <Bet:Amount>`
 
 <h3>Payouts</h3>
 
