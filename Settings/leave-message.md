@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/Settings-administrative">Settings</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/Settings-administrative/leaveMessageAlt.cc.go">leaveMessage</a></h1>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/Settings">Settings</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/Settings/leaveMessage.yag">leaveMessage</a></h1>
 
 <h3>Description</h3>
 
