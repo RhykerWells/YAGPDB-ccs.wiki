@@ -1,8 +1,8 @@
-<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/MoneyManagement">MoneyManagement</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/MoneyManagement/dep-with.cc.go">Withdraw</a></h1>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/MoneyManagement">MoneyManagement</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/MoneyManagement/dep-with.yag">Withdraw</a></h1>
 
 <h3>Description</h3>
 
-Withdraws moneu from your bank to your cash.
+Withdraws money from your bank to your cash.
 
 <h3>Use</h3>
 

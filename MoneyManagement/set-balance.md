@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/MoneyManagement">MoneyManagement</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/MoneyManagement/add-removeMoney.cc.go">Addmoney</a></h1>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/MoneyManagement">MoneyManagement</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/MoneyManagement/add-removeMoney.yag">Addmoney</a></h1>
 
 | :warning: This command requires `ManageServer` or `Administrator` |
 | ----------------------------------------------------------------- |
@@ -17,4 +17,4 @@ Sets a users specified cash/bank balance to <Amount>
 
 <h3>Required</h3>
 
-`YES`
+`NO`
