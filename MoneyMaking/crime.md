@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/MoneyMaking">MoneyMaking</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/MoneyMaking/work-crime-rob.cc.go">Crime</a></h1>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/MoneyMaking">MoneyMaking</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/MoneyMaking/work-crime-rob.yag">Crime</a></h1>
 
 <h3>Description</h3>
 
@@ -11,10 +11,6 @@ Value in between `min` and `max` multiplied up to 4
 <h3>Use</h3>
 
 `crime`
-
-<h3>Aliases</h3>
-
-`commitcrime`, `commit-crime`
 
 <h3>Required</h3>
 

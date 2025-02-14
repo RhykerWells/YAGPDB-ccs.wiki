@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/MoneyMaking">MoneyMaking</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/MoneyMaking/roll-snakeeyes.cc.go">snakeEyes</a></h1>
+<h1><a href="https://github.com/Ranger-4297/YAGPDB-ccs/tree/main/Economy/MoneyMaking">MoneyMaking</a>/<a href="https://github.com/Ranger-4297/YAGPDB-ccs/blob/main/Economy/MoneyMaking/roll-snakeeyes.yag">snakeEyes</a></h1>
 
 <h3>Description</h3>
 
@@ -11,7 +11,7 @@ Chance of landing snake-eyes is 1:36
 
 <h3>Aliases</h3>
 
-`snake-eyes`, `snakeyes`, `snak-eyes`
+`snake-eyes`
 
 <h3>Required</h3>
 
