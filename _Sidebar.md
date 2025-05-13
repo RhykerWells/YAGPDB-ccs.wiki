@@ -32,7 +32,6 @@
     • [[join-message|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/join-message]]
     • [[leave-message|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/leave-message]]
     • [[set-server|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set-server]]
-    • [[set-user|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/set-user]]
     • [[reset-user|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/reset-user]]
     • [[view-settings|https://github.com/Ranger-4297/YAGPDB-ccs/wiki/viewsettings]]
 </details>
